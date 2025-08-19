@@ -1,0 +1,18 @@
+pandas
+numpy
+scikit-learn
+streamlit
+pillow
+easyocr
+joblib
+plotly
+# Summary Table:
+# Library	                     Main Purpose
+# pandas	                     Data handling and manipulation
+# numpy	                         Numerical computations
+# scikit-learn	                 Machine learning algorithms
+# streamlit	                     Interactive data apps
+# pillow	                     Image processing
+# easyocr	                     Text extraction from images (OCR)
+# joblib	                     Model saving/loading
+# plotly	                     Interactive data visualizations
